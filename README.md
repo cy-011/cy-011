@@ -58,7 +58,7 @@ Singapore | Undergraduate
 
 | Project | Description | Language | Status |
 |---------|-------------|----------|--------|
-| **miniDB** | A lightweight database engine built from scratch to explore database fundamentals, memory management and data structures. | C | In Development |
+| **miniDB** | A lightweight database engine built from scratch to explore database fundamentals, memory management and data structures. | C | Completed |
 
 ## Career Interests
 
