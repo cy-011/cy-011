@@ -58,7 +58,7 @@ Singapore | Undergraduate
 
 | Project | Description | Language | Status |
 |---------|-------------|----------|--------|
-| **miniDB** | A lightweight database engine built from scratch to explore database fundamentals, memory management and data structures. | C | Completed |
+| **MiniDB** | An in-memory key-value database in C with a hash table, file persistence, and a CivetWeb REST API. | C | Completed |
 
 ## Career Interests
 
