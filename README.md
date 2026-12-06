@@ -59,6 +59,7 @@ Singapore | Undergraduate
 | Project | Description | Language | Status |
 |---------|-------------|----------|--------|
 | **MiniDB** | An in-memory key-value database in C with a hash table, file persistence, and a CivetWeb REST API. | C | Completed |
+| [QuantEngine](https://github.com/cy-011/QuantEngine) | A simulated trading engine in C featuring buy/sell limit orders, price-time priority matching, and full and partial fills. Progressively expanding into a quantitative research platform. | C | In progress |
 
 ## Career Interests
 
